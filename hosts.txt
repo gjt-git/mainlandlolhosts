@@ -1,0 +1,5 @@
+183.47.107.234 gz100-ejabberd.lol.qq.com
+183.2.143.196 gz100-sgp.lol.qq.com
+183.47.125.30 gz100-cc.lol.qq.com
+183.2.143.196 gz100-rms.lol.qq.com
+171.108.210.252 lol.qq.com
